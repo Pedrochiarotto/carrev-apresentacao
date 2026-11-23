@@ -80,3 +80,13 @@ Os links por slide funcionam no site publicado, por exemplo, a síntese estraté
 Os dez slides foram aprofundados com base no código local do backend e do frontend CarRev, relacionando arquitetura, operação da revenda e experiência do comprador final. A narrativa distingue implementação no MVP, hipóteses de negócio, resultados a medir e evolução futura. Veja [a base do conteúdo e seus limites](docs/base-do-conteudo.md).
 
 A revisão é entregue por pull request. Após o merge na `main`, o workflow existente publica a apresentação no GitHub Pages.
+
+## Governança em Sistemas de Informação
+
+Apresentação independente com dez slides sobre estratégias de implantação de um modelo de governança na startup CarRev, comparando COBIT e ITIL e propondo uma implantação inicial do ITIL 4. Indicadores e cronograma são propostas acadêmicas.
+
+- Site: https://pedrochiarotto.github.io/carrev-apresentacao/governanca/
+- PDF: https://pedrochiarotto.github.io/carrev-apresentacao/governanca/exports/CarRev_Governanca_ITIL_Apresentacao.pdf
+- Fonte: `public/governanca/index.html`; fontes locais e licença em `public/governanca/assets/fonts/`.
+
+Abra o HTML diretamente ou use o site publicado. Setas, Page Up/Page Down, Home/End e gestos horizontais navegam pelos slides; F alterna a tela cheia. O workflow existente copia a pasta `public` durante a compilação e publica esta apresentação junto com o site principal.
