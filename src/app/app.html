@@ -1,4 +1,13 @@
-<div class="app-shell">
+<main class="published-presentation">
+  <iframe
+    class="published-presentation__frame"
+    src="CarRev-Apresentacao.html"
+    title="Apresentação CarRev — Jornada EIBM"
+    allowfullscreen>
+  </iframe>
+</main>
+
+<div class="app-shell" aria-hidden="true">
 <header class="topbar" aria-label="Controles da apresentação">
  <a class="brand-mini" href="#slide-1" (click)="goTo(0)"><span class="brand-dot">C<span><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg></span></span><strong>Car<span>Rev</span></strong><span class="brand-divider"></span><span class="edition">JORNADA ESTRATÉGICA</span></a>
  <div class="nav-cluster"><button class="control icon" (click)="goTo(current()-1)" [disabled]="current()===0" aria-label="Slide anterior">‹</button><div class="counter"><span>{{ number(current()) }}</span><span class="counter-sep">/</span><span>{{slides.length}}</span></div><button class="control icon" (click)="goTo(current()+1)" [disabled]="current()===slides.length - 1" aria-label="Próximo slide">›</button></div>

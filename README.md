@@ -60,6 +60,30 @@ Sequência atual:
 
 O mapa de empatia e a matriz BCG da versão anterior não fazem parte do novo arquivo e foram substituídos pela sequência revisada. O logotipo e a foto da persona continuam sendo os do material fornecido. O canvas de marketing preserva a data de 17/09/2026 indicada no PowerPoint.
 
+## Jornada EIBM 01–13
+
+A versão publicada também inclui a apresentação consolidada em
+`public/CarRev-Apresentacao.html`. Ela é exibida pela aplicação Angular e
+organiza as etapas na ordem:
+
+1. PTM;
+2. modelo digital e comunidade;
+3. equipe, persona e mapa de empatia;
+4. mercado e oportunidades;
+5. Business Model Canvas;
+6. MVP;
+7. viabilidade financeira e crowdfunding;
+8. transformação digital com IA;
+9. SCALE: Staff on Demand, Community & Crowd e AI Algorithms;
+10. SCALE: Leveraged Assets e Engagement;
+11. IDEAS: Interface e Dashboard;
+12. IDEAS: Experimentation;
+13. IDEAS: Autonomy e Social Technology.
+
+O arquivo HTML mantém sumário, notas de fontes, atalhos, tela cheia e
+impressão. Ele diferencia funcionalidades verificadas no projeto TCC de
+projeções e hipóteses acadêmicas dos canvas.
+
 Não há conexão com o backend do software CarRev; este projeto é a apresentação do negócio.
 
 ## Validação realizada
