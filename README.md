@@ -114,3 +114,12 @@ Apresentação independente com dez slides sobre estratégias de implantação d
 - Fonte: `public/governanca/index.html`; fontes locais e licença em `public/governanca/assets/fonts/`.
 
 Abra o HTML diretamente ou use o site publicado. Setas, Page Up/Page Down, Home/End e gestos horizontais navegam pelos slides; F alterna a tela cheia. O workflow existente copia a pasta `public` durante a compilação e publica esta apresentação junto com o site principal.
+
+## Defesa de TCC
+
+Apresentação da defesa de TCC CarRev, na versão sem comparação FIPE.
+
+- Site: https://pedrochiarotto.github.io/carrev-apresentacao/defesa-tcc/
+- Fonte: `public/defesa-tcc/index.html`.
+
+O HTML contém os recursos incorporados e é publicado pelo workflow existente.
